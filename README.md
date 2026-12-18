@@ -28,4 +28,4 @@ I hooked up my Spotify account using this awesome [library](https://github.com/P
 
 ### UI
 
-The UI's design is heavily influenced by listMaven and was created using [Figma](https://www.figma.com).
+The UI's design is heavily influenced by [listMaven](https://github.com/cooperbell/listMaven-public) and was created using [Figma](https://www.figma.com).
